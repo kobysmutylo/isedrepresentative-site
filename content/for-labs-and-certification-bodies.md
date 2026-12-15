@@ -4,7 +4,7 @@ description: How laboratories and certification bodies refer foreign clients for
 h1: For test laboratories and certification bodies
 short: For labs and CBs
 type: page
-updated: 2026-09-09
+updated: 2026-12-14
 ---
 
 <div class="answer" markdown="1">
@@ -20,6 +20,10 @@ Smutylo Law+ does not test, certify, list or consult on technical compliance, so
 **Refer.** Send the client to [isedrepresentative.com/quote/](/quote/). They deal with us directly; you receive the letter from them.
 
 **Order on their behalf.** Submit orders for each client in your own name. Letters name your client as applicant and us as representative. You invoice your client as part of the project, and we can put several certifications on one consolidated invoice or work to your purchase order so your finance team handles one payment instead of many.
+
+## FCC U.S. agent for the same clients
+
+A foreign client filing with the FCC also needs a U.S. agent for service of process under 47 CFR 2.911(d)(7). We arrange one: an individual physically located in Santa Barbara, California, with an FRN, who is not a TCB or a test lab and is not affiliated with one. The fee is US$499 per FCC ID per year. We complete your U.S. agent form or supply our own letter. See the [FCC U.S. agent service](/fcc-us-agent-service/).
 
 ## Your template or ours
 

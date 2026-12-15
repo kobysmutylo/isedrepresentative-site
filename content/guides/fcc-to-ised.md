@@ -5,7 +5,7 @@ h1: From FCC to ISED: bringing a US-certified product into Canada
 short: FCC to ISED
 type: guide
 date: 2026-08-20
-updated: 2026-09-10
+updated: 2026-12-14
 order: 09
 ---
 
@@ -50,7 +50,7 @@ ISED's Class I and Class II permissive change framework in RSP-100 section 10 pa
 
 ## The FCC U.S. agent is a separate appointment
 
-Since FCC 22-84, every applicant for FCC equipment authorization designates a U.S. agent for service of process under 47 CFR 2.911(d)(7). That appointment does not satisfy, and is not satisfied by, the ISED Canadian Representative; the two are compared in [FCC U.S. agent vs ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/).
+Since FCC 22-84, every applicant for FCC equipment authorization designates a U.S. agent for service of process under 47 CFR 2.911(d)(7). That appointment does not satisfy, and is not satisfied by, the ISED Canadian Representative; the two are compared in [FCC U.S. agent vs ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/). An applicant outside the United States needs both. We act as the Canadian Representative and can arrange the [FCC U.S. agent](/fcc-us-agent-service/) under the same request.
 
 ## Modules
 

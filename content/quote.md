@@ -4,7 +4,7 @@ description: Request an RSP-100 Canadian Representative attestation letter. US$4
 h1: Request your attestation letter
 short: Request
 type: page
-updated: 2026-09-24
+updated: 2026-12-14
 ---
 
 <div class="answer" markdown="1">
@@ -68,6 +68,9 @@ US$499 per certified product, paid once, covering the appointment for as long as
 <input id="cb" name="certification_body" placeholder="Helps us match their preferred template">
 <label for="more">Additional products or notes</label>
 <textarea id="more" name="notes" placeholder="List further certifications here, or attach details by reply email."></textarea>
+<label><input type="checkbox" name="fcc_agent" value="yes" style="width:auto"> Add an FCC U.S. agent for service of process (US$499 per FCC ID per year). For applicants with no U.S. office who are also certifying with the FCC. <a href="/fcc-us-agent-service/">What it covers</a></label>
+<label for="fccid">FCC ID (only if you are adding the FCC U.S. agent)</label>
+<input id="fccid" name="fcc_id" placeholder="e.g. 2ABCD-MODEL1 — add your FRN and TCB in the notes above">
 <label><input type="checkbox" name="label_review" value="yes" style="width:auto"> Add a label and manual review (US$249 per certification). We review your label, user manual and packaging against RSS-Gen before you print. <a href="/label-and-manual-review/">What it covers</a></label>
 </fieldset>
 

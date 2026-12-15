@@ -56,6 +56,7 @@ PERSON_JSON = {
     "knowsAbout": [
         "ISED certification", "RSP-100", "Canadian Representative", "Radio equipment certification Canada",
         "Attestation letter", "Wireless device market access Canada",
+        "FCC U.S. agent for service of process (47 CFR 2.911(d)(7))",
     ],
     "sameAs": [
         "https://www.linkedin.com/in/koby-smutylo-businesslaw",
@@ -113,9 +114,27 @@ SERVICE_JSON = {
 }
 
 
+FCC_SERVICE_JSON = {
+    "@type": "Service",
+    "@id": SITE + "/fcc-us-agent-service/#service",
+    "name": "FCC U.S. Agent for Service of Process",
+    "serviceType": "U.S. agent for service of process for FCC equipment authorization (47 CFR 2.911(d)(7))",
+    "provider": {"@id": SITE + "/#organization"},
+    "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide (applicants outside the United States)"}],
+    "audience": {"@type": "BusinessAudience", "audienceType": "FCC equipment authorization applicants located outside the United States"},
+    "url": SITE + "/fcc-us-agent-service/",
+    "termsOfService": SITE + "/terms/",
+    "offers": [
+        {"@type": "Offer", "name": "FCC U.S. agent for service of process, per FCC ID per year", "price": "499",
+         "priceCurrency": "USD", "url": SITE + "/fcc-us-agent-service/", "availability": "https://schema.org/InStock",
+         "description": "Annual fee per FCC ID. The designated agent is a U.S.-resident individual physically located in California, acting under an arrangement with Smutylo Law+."},
+    ],
+}
+
+
 LSO = "https://lsodirectory.lso.ca/en-US/licensee-detail/?lawsocietynumber=44441E"
 LANGS = {
-    "en": dict(html="en-CA", og="en_CA", name="English", home="Home", nav=[("/canadian-representative-service/","Service"),("/pricing/","Pricing"),("/guides/","Guides"),("/updates/","Updates"),("/faq/","FAQ"),("/about/","About"),("/contact/","Contact")],
+    "en": dict(html="en-CA", og="en_CA", name="English", home="Home", nav=[("/canadian-representative-service/","Service"),("/fcc-us-agent-service/","FCC agent"),("/pricing/","Pricing"),("/guides/","Guides"),("/updates/","Updates"),("/faq/","FAQ"),("/about/","About"),("/contact/","Contact")],
                cta_btn="Request your letter", cta_h="Need your attestation letter today?", cta_p="US ${per} per certified product \u2014 Canadian Representation for as long as that product is offered on the Canadian market. Every request is reviewed personally by Koby Smutylo before the signed PDF is issued, the same business day. Prefer email? Write to <a href=\"mailto:info@isedrepresentative.com\">info@isedrepresentative.com</a>.", cta_price="See pricing",
                skip="Skip to content", tag="A service of Smutylo Law+ · est. 2010", top1="Canadian Representative for ISED certification · RSP-100 s. 4.1", top2="Ottawa, Canada · Eastern Time",
                byline='Written by <a href="/about/">Koby Smutylo</a>, lawyer (<a href="{lso}" rel="noopener">Law Society of Ontario</a>, called 2001), ISED Canadian Representative since 2010. Last reviewed <time datetime="{d}">{dp}</time>.',
@@ -268,7 +287,7 @@ def breadcrumbs(slug, meta):
 
 
 def schema_for(slug, meta, faqs, body_text):
-    graph = [ORG_JSON, PERSON_JSON, SERVICE_JSON,
+    graph = [ORG_JSON, PERSON_JSON, SERVICE_JSON, FCC_SERVICE_JSON,
              {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": SITE_NAME,
               "publisher": {"@id": SITE + "/#organization"}, "inLanguage": "en-CA"}]
     page_id = SITE + slug + "#webpage"
@@ -276,7 +295,7 @@ def schema_for(slug, meta, faqs, body_text):
     page = {
         "@type": "WebPage", "@id": page_id, "url": SITE + slug, "name": meta["title"],
         "description": meta["description"], "isPartOf": {"@id": SITE + "/#website"},
-        "about": {"@id": SERVICE_JSON["@id"]}, "inLanguage": LANGS[lang_of(slug)]["html"],
+        "about": {"@id": FCC_SERVICE_JSON["@id"] if slug == "/fcc-us-agent-service/" else SERVICE_JSON["@id"]}, "inLanguage": LANGS[lang_of(slug)]["html"],
         "dateModified": meta.get("updated", meta.get("date", TODAY)),
         "reviewedBy": {"@id": PERSON_JSON["@id"]},
     }
@@ -403,7 +422,7 @@ def render(slug, meta, body_html, faqs):
 </div>
 <div>
 <p class="foot-h">Service</p>
-<ul><li><a href="/canadian-representative-service/">Canadian Representative service</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/label-and-manual-review/">Label and manual review</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/quote/">Request your attestation letter</a></li><li><a href="/revise/">Revise an existing letter</a></li><li><a href="/for-labs-and-certification-bodies/">For labs and certification bodies</a></li></ul>
+<ul><li><a href="/canadian-representative-service/">Canadian Representative service</a></li><li><a href="/fcc-us-agent-service/">FCC U.S. agent service</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/label-and-manual-review/">Label and manual review</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/quote/">Request your attestation letter</a></li><li><a href="/revise/">Revise an existing letter</a></li><li><a href="/for-labs-and-certification-bodies/">For labs and certification bodies</a></li></ul>
 </div>
 <div>
 <p class="foot-h">Learn</p>
@@ -444,9 +463,21 @@ REVIEW_CTA = ('<aside class="cta"><h2>Printing labels for Canada?</h2>'
               '<a class="btn" href="/quote/">Order with an appointment</a></p></aside>')
 
 
+FCC_CTA = ('<aside class="cta"><h2>Need a U.S. agent for your FCC application?</h2>'
+           '<p>US$499 per FCC ID per year. The designated agent is an individual physically located in '
+           'California with an FRN, named in a designation letter you countersign and give to your TCB. '
+           'Add the ISED Canadian Representative letter in the same request for US$499 per certified '
+           'product, paid once. Questions? Write to '
+           '<a href="mailto:info@isedrepresentative.com">info@isedrepresentative.com</a>.</p>'
+           '<p><a class="btn btn-primary" href="/quote/">Request an FCC U.S. agent</a> '
+           '<a class="btn" href="/pricing/">See pricing</a></p></aside>')
+
+
 def cta_html(lang, kind=""):
     if kind == "review" and lang == "en":
         return REVIEW_CTA
+    if kind == "fcc" and lang == "en":
+        return FCC_CTA
     L = LANGS[lang]
     return (f'<aside class="cta"><h2>{L["cta_h"]}</h2><p>{L["cta_p"].format(per=PRICE_PER)}</p>'
             f'<p><a class="btn btn-primary" href="/quote/">{L["cta_btn"]}</a> <a class="btn" href="{localize("/pricing/", lang)}">{L["cta_price"]}</a></p></aside>')
@@ -520,7 +551,7 @@ def main():
 
     # llms.txt
     lines = [f"# {SITE_NAME}", "",
-             f"> Canadian Representative service for ISED radio equipment certification (RSP-100 s. 4.1), operated by Koby Smutylo, an Ontario lawyer, since 2010. Flat fee US ${PRICE_PER} per certified product, covering Canadian Representation for as long as the product is offered on the Canadian market. Signed attestation letter the same business day.",
+             f"> Canadian Representative service for ISED radio equipment certification (RSP-100 s. 4.1), operated by Koby Smutylo, an Ontario lawyer, since 2010. Flat fee US ${PRICE_PER} per certified product, covering Canadian Representation for as long as the product is offered on the Canadian market. Signed attestation letter the same business day. Also arranges the FCC U.S. agent for service of process (47 CFR 2.911(d)(7)) for applicants with no U.S. office: US $499 per FCC ID per year, with a designated agent physically located in California.",
              "", "Key facts: provider Smutylo Law+, 150 Elgin Street, Suite 1060, Ottawa, Ontario K2P 1L4, Canada. Contact info@isedrepresentative.com, +1 613 869 5440. Primary regulatory source: RSP-100 Issue 12 section 4.1.", ""]
     OTHER = "Other languages (中文 / 한국어 / 日本語 / Deutsch / Français)"
     groups = {"Core pages": [], "Guides": [], "Updates": [], "Industries": [], "Countries": [], OTHER: []}

@@ -3,7 +3,7 @@ title: Pricing | ISED Canadian Representative | US$499 per Product
 description: US$499 per certified product, paid once. Canadian Representative for ISED certification for as long as the product is offered on the Canadian market.
 h1: Pricing
 type: pricing
-updated: 2026-09-24
+updated: 2026-12-14
 ---
 
 <div class="answer" markdown="1">
@@ -27,6 +27,10 @@ updated: 2026-09-24
 ## Optional: label and manual review
 
 US$249 per IC certification number. We review your label artwork, user manual and packaging against RSS-Gen Issue 6, ICES-Gen and your REL listing, and send written comments with one re-check of revised files included. It is a document review. It is not testing or certification. Add it on the [request form](/quote/), or order it on its own. Details: [label and manual review](/label-and-manual-review/).
+
+## FCC U.S. agent for service of process
+
+US$499 per FCC ID per year. If you are certifying with the FCC and have no U.S. office, we arrange the U.S. agent that 47 CFR 2.911(d)(7) requires: an individual physically located in California, named in a designation letter you countersign and give to your TCB. Unlike the Canadian Representative fee, this one is annual, because the agent has to stay in place until at least one year after U.S. marketing and importation end. Add it on the [request form](/quote/), or order it on its own. Details: [FCC U.S. agent service](/fcc-us-agent-service/).
 
 ## Certifying several products a year?
 
@@ -55,7 +59,7 @@ No. Revisions are free, with no time limit and no cap on how many you request, f
 
 ### Is there an annual fee or a renewal fee?
 
-No. US$499 is paid once per certified product and covers Canadian Representation for that certification for as long as the product is offered on the Canadian market. There is no annual fee, no renewal date and no second invoice.
+Not for the Canadian Representative appointment. US$499 is paid once per certified product and covers Canadian Representation for that certification for as long as the product is offered on the Canadian market. There is no annual fee, no renewal date and no second invoice. The optional FCC U.S. agent service is separate and is billed at US$499 per FCC ID per year.
 
 ### Is there a fee if ISED contacts you about my product?
 

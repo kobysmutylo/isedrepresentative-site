@@ -4,7 +4,7 @@ description: Canadian Representative for ISED certification from an Ontario law 
 h1: The Canadian Representative service, in full
 short: Service
 type: service
-updated: 2026-09-24
+updated: 2026-12-14
 ---
 
 <div class="answer" markdown="1">
@@ -34,7 +34,7 @@ In practice that means a Canadian address and a reachable Canadian contact on th
 
 ## What is not included
 
-Testing, certification filing, listing in ISED's Radio Equipment List, or technical compliance advice. Those are the jobs of your laboratory and certification body, and we work alongside both. A review of your label artwork and user manual against RSS-Gen is available as an optional add-on at US$249 per certification; see [label and manual review](/label-and-manual-review/). Canadian legal advice beyond the representative role is available separately through [Smutylo Law+](https://lawyercorporation.ca/canadian-representative/) on normal terms.
+Testing, certification filing, listing in ISED's Radio Equipment List, or technical compliance advice. Those are the jobs of your laboratory and certification body, and we work alongside both. A review of your label artwork and user manual against RSS-Gen is available as an optional add-on at US$249 per certification; see [label and manual review](/label-and-manual-review/). If you are also certifying with the FCC and have no U.S. office, we can arrange your [FCC U.S. agent for service of process](/fcc-us-agent-service/) at US$499 per FCC ID per year. Canadian legal advice beyond the representative role is available separately through [Smutylo Law+](https://lawyercorporation.ca/canadian-representative/) on normal terms.
 
 ## Term
 

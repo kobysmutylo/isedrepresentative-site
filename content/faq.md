@@ -4,7 +4,7 @@ description: Answers to the questions manufacturers, labs and certification bodi
 h1: ISED Canadian Representative: frequently asked questions
 short: FAQ
 type: faq
-updated: 2026-09-24
+updated: 2026-12-14
 ---
 
 <div class="answer" markdown="1">
@@ -44,7 +44,7 @@ The company number is the identifier ISED assigns to a registered applicant; it 
 
 ### Do I also need an FCC U.S. agent?
 
-For an FCC certification, yes: 47 CFR 2.911(d)(7) requires every applicant to designate an agent in the United States for service of process. It is a separate appointment under a different law, and we do not provide it. The two roles are compared in [FCC U.S. agent vs ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/).
+For an FCC certification, yes: 47 CFR 2.911(d)(7) requires every applicant to designate an agent in the United States for service of process. It is a separate appointment under a different law, and the agent has to be in the United States. We arrange one for applicants with no U.S. office, at US$499 per FCC ID per year: see [FCC U.S. agent for service of process](/fcc-us-agent-service/). The two roles are compared in [FCC U.S. agent vs ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/).
 
 ### How do I hire a Canadian Representative?
 

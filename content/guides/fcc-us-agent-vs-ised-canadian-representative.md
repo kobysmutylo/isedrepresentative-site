@@ -1,11 +1,11 @@
 ---
 title: FCC U.S. Agent vs ISED Canadian Representative: Two Separate Duties
-description: The FCC's U.S. agent for service of process (47 CFR 2.911(d)(7), FCC 22-84) and ISED's Canadian Representative (RSP-100 s. 4.1) are different appointments under different laws. What each requires, who can hold each, and why one company cannot hold both.
+description: The FCC's U.S. agent for service of process (47 CFR 2.911(d)(7), FCC 22-84) and ISED's Canadian Representative (RSP-100 s. 4.1) are different appointments under different laws. What each requires, who can hold each, and how to appoint both.
 h1: FCC U.S. agent vs ISED Canadian Representative
 short: FCC agent vs Canadian rep
 type: guide
 date: 2026-09-09
-updated: 2026-09-09
+updated: 2026-12-14
 order: 20
 ---
 
@@ -45,16 +45,20 @@ The stronger question is which appointment carries more ongoing work. The FCC ag
 
 ## What we do and do not do
 
-We act as Canadian Representative under RSP-100 and DC-01. We do not act as FCC U.S. agent, because we have no U.S. place of business, and we would not want a client to rely on a nominal one. Manufacturers using a U.S. FCB for both certifications under the Canada–US mutual recognition arrangement can appoint their U.S. agent and their Canadian Representative separately and give both letters to the same FCB; the FCB records each against the appropriate application. See [from FCC to ISED](/guides/fcc-to-ised/) for the rest of the U.S.-to-Canada process.
+We act as Canadian Representative under RSP-100 and DC-01, from Ottawa. We do not sign as FCC U.S. agent ourselves, because we have no U.S. place of business and a Canadian address does not satisfy the rule.
+
+Since December 2026 we also arrange the FCC appointment. The designated agent is an individual who lives in the United States, is physically located in Santa Barbara, California, and holds an FRN. The agent acts under an arrangement with Smutylo Law+ and is named in your designation letter. That makes ours the second kind of package described above: one firm to deal with and two appointees, each located in the country where it has to be. The price is US$499 per FCC ID per year. Details are on the [FCC U.S. agent service](/fcc-us-agent-service/) page.
+
+Manufacturers using a U.S. FCB for both certifications under the Canada–US mutual recognition arrangement can appoint their U.S. agent and their Canadian Representative separately and give both letters to the same FCB; the FCB records each against the appropriate application. See [from FCC to ISED](/guides/fcc-to-ised/) for the rest of the U.S.-to-Canada process.
 
 <div class="source" markdown="1">
-**Sources.** [47 CFR 2.911(d)(7)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR491b8ce5b4e7963/section-2.911), eCFR, as read September 2026. FCC 22-84, Report and Order, *Protecting Against National Security Threats to the Communications Supply Chain through the Equipment Authorization Program*, released November 25, 2022 ([Federal Register publication](https://public-inspection.federalregister.gov/2022-28263.pdf)). [RSP-100, Issue 12](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-standards-procedures-rsp/rsp-100-certification-radio-apparatus-and-broadcasting-equipment), section 4.1. [DC-01, Issue 7](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/terminal-attachment-program-procedures/dc-01-procedure-declaration-conformity-and-registration-terminal-equipment), section 6. We are not U.S. counsel; confirm FCC obligations with your TCB or U.S. adviser.
+**Sources.** [47 CFR 2.911(d)(7)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR491b8ce5b4e7963/section-2.911), eCFR, as read December 2026. FCC 22-84, Report and Order, *Protecting Against National Security Threats to the Communications Supply Chain through the Equipment Authorization Program*, released November 25, 2022 ([Federal Register publication](https://public-inspection.federalregister.gov/2022-28263.pdf)). [RSP-100, Issue 12](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-standards-procedures-rsp/rsp-100-certification-radio-apparatus-and-broadcasting-equipment), section 4.1. [DC-01, Issue 7](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/terminal-attachment-program-procedures/dc-01-procedure-declaration-conformity-and-registration-terminal-equipment), section 6. We are not U.S. counsel; confirm FCC obligations with your TCB or U.S. adviser.
 </div>
 
 <!--faq-->
 ### Can my FCC U.S. agent also be my ISED Canadian Representative?
 
-Only if it has a genuine place of business in Canada as well as the United States. The FCC role requires a U.S. address; the ISED role requires a Canadian one. Most "both" offers are two entities under one contract.
+Only if it has a genuine place of business in Canada as well as the United States. The FCC role requires a U.S. address; the ISED role requires a Canadian one. Most "both" offers are two appointees under one contract, and ours is one of them.
 
 ### Does a Canadian company need an FCC U.S. agent?
 
@@ -70,5 +74,5 @@ The FCC agent for at least one year after U.S. marketing and importation end, or
 
 ### Do you provide FCC U.S. agent services?
 
-No. We act only as Canadian Representative, from Ottawa.
+Yes, since December 2026. We arrange a U.S. agent for service of process who is physically located in California, for US$499 per FCC ID per year. We remain your Canadian Representative ourselves, from Ottawa. See the [FCC U.S. agent service](/fcc-us-agent-service/).
 <!--/faq-->

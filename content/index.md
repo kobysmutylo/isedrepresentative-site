@@ -3,7 +3,7 @@ title: ISED Canadian Representative | US$499, Same-Day Letter | Law Firm
 description: Need an ISED Canadian Representative? Ontario law firm, not a lab or CB. Signed RSP-100 s. 4.1 letter the same business day. US$499 per product, paid once.
 h1: Canadian Representative for ISED wireless device certification
 type: page
-updated: 2026-09-09
+updated: 2026-12-14
 ---
 
 <div class="hero" markdown="1">
@@ -40,6 +40,10 @@ The representative role is a standing legal commitment rather than a one-time do
 ## Pricing, stated plainly
 
 **US$499 per certified product**, paid once. That fee appoints us for one IC certification number, including every model and HVIN listed under it, and keeps us in place for as long as the product is offered on the Canadian market — the period RSP-100 requires you to have a representative. There is no renewal date and no second invoice. Revisions to an existing letter — a new model number, a corrected address — are free, with no time limit. Nothing else. [Full pricing](/pricing/).
+
+## Also certifying with the FCC?
+
+The FCC has its own requirement: every applicant for equipment certification designates an agent located in the United States to accept service of process. We arrange that agent for applicants with no U.S. office, for US$499 per FCC ID per year. The agent is an individual physically located in California, and we remain your Canadian Representative from Ottawa. One request covers both. [FCC U.S. agent service](/fcc-us-agent-service/).
 
 ## Trusted by manufacturers and laboratories
 

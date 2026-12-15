@@ -5,7 +5,7 @@ h1: Canadian Representative for manufacturers in Turkey
 short: Turkey
 type: country
 date: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-14
 order: 18
 ---
 
@@ -26,7 +26,7 @@ What is worth checking early, rather than late, is that the laboratory producing
 Turkish manufacturers exporting broadly often hold several representative-type appointments at once, and they are not interchangeable.
 
 - The **EU authorised representative** under the Radio Equipment Directive holds the EU declaration of conformity and technical documentation and answers to EU market surveillance authorities.
-- The **FCC US agent** for service of process is a US requirement for FCC certification, with its own rules. We do not act as FCC agent; see [FCC US agent versus ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/).
+- The **FCC US agent** for service of process is a US requirement for FCC certification, with its own rules, and the agent has to be located in the United States. We arrange one for US$499 per FCC ID per year; see the [FCC U.S. agent service](/fcc-us-agent-service/) and [FCC US agent versus ISED Canadian Representative](/guides/fcc-us-agent-vs-ised-canadian-representative/).
 - The **ISED Canadian Representative** answers ISED enquiries about one specific Canadian certification and provides audit samples at no charge to ISED, from an address in Canada.
 
 Naming the wrong one on the ISED application is a predictable cause of certification-body returns. See [the requirement explained](/guides/canadian-representative-requirement-rsp-100/).
@@ -56,7 +56,7 @@ A recognized one outside Turkey. Where an FCC programme is already running, the 
 
 ### Is our FCC US agent the same as the Canadian Representative?
 
-No. Different country, different requirement, different rules. We act as Canadian Representative and do not act as FCC agent.
+No. Different country, different requirement, different rules. We act as Canadian Representative from Ottawa, and we can arrange a separate FCC U.S. agent located in California; see the [FCC U.S. agent service](/fcc-us-agent-service/).
 
 ### Does the representative have to be renewed each year?
 
